@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Michele Tempesta | International Barber Educator</title>
+<meta name="claude:search" content="Personal brand website for Michele Tempesta, barber educator and founder of Stormen Barber, in English and Italian. Editorial single page with work gallery, education, shows, partnerships and enquiry paths. Photo positions are marked for real images.">
+<meta name="description" content="Barber education, seminars and live demonstrations by Michele Tempesta.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111820;--chalk:#F2F1EC;--blue:#416A9B;--graph:#252B32;--steel:#AAB2B8;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+body{background:var(--chalk);color:var(--ink);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--chalk);z-index:10}
+h1,h2,h3{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;line-height:1.02}
+h1{font-size:clamp(3rem,8vw,7.5rem)}h2{font-size:clamp(2.4rem,6vw,5.5rem);margin-bottom:20px}h3{font-size:1.5rem;font-weight:400}
+p{max-width:52ch}a{color:inherit}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--chalk);display:flex;gap:22px;align-items:center;padding:14px 5vw;font-size:.85rem}
+nav b{font:600 1.15rem Oswald,sans-serif;margin-right:auto}nav a{text-decoration:none}
+button{font:600 .85rem Manrope,sans-serif;cursor:pointer;background:none;color:inherit;border:0}
+section{padding:clamp(64px,10vw,140px) 5vw}
+.dark{background:var(--ink);color:var(--chalk)}.graph{background:var(--graph);color:var(--chalk)}
+.ph{background:var(--graph);color:var(--steel);border:1px solid #416A9B66;display:flex;align-items:flex-end;padding:14px;font-size:.78rem;width:100%;min-height:220px;text-align:left}
+.btn{display:inline-block;padding:14px 22px;border:1px solid currentColor;text-decoration:none;margin:24px 10px 0 0;font-weight:600}
+.solid{background:var(--blue);border-color:var(--blue);color:#fff}
+#hero{display:grid;grid-template-columns:1.25fr 1fr;padding:0;min-height:86vh}
+#hero>div:first-child{padding:8vh 0 8vh 5vw;align-self:end;position:relative;z-index:1}
+#hero h1{width:112%;text-shadow:0 0 18px var(--chalk)}#hero p{margin-top:24px}
+#hero .ph{height:100%;animation:wipe 1.2s ease both}@keyframes wipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:40px}
+.gal .ph{cursor:zoom-in}.gal .ph:hover{border-color:var(--steel)}
+.g1{grid-column:1/6;height:620px}.g2{grid-column:6/13;height:400px}.g3{grid-column:6/9;height:208px}.g4{grid-column:9/13;height:208px}
+#about{display:grid;grid-template-columns:1fr 2fr;gap:6vw}#about .ph{height:440px}
+#about blockquote{font:400 clamp(1.6rem,3vw,2.6rem)/1.25 Oswald,sans-serif;margin-bottom:28px}
+.rows{margin-top:56px}.row{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:26px 0;border-top:1px solid #AAB2B855}.row h3{font-size:clamp(1.6rem,3.5vw,3rem)}
+#shows{padding-inline:0}#shows>.t{padding:0 5vw}
+.strip{display:flex;overflow-x:auto;gap:12px;margin-top:40px;padding:0 5vw;scroll-snap-type:x mandatory}.strip .ph{flex:0 0 min(78vw,760px);height:460px;scroll-snap-align:center}.strip .ph:nth-child(2){flex-basis:min(60vw,380px)}
+#stormen{background:var(--blue);color:#fff;text-align:center}#stormen h2{font-size:clamp(3.5rem,14vw,13rem)}#stormen p{margin:auto}#stormen .ph{height:300px;margin-top:40px}
+.marks{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;font:400 clamp(2.4rem,7vw,6rem) Oswald,sans-serif;border-block:1px solid var(--steel);padding:30px 0;margin:40px 0}
+.paths button{display:block;width:100%;text-align:left;font:400 clamp(1.4rem,3vw,2.4rem) Oswald,sans-serif;padding:18px 0;border-bottom:1px solid #AAB2B855}
+.paths button[aria-pressed=true]{color:var(--steel);border-color:var(--blue);border-width:3px}
+textarea{width:100%;max-width:640px;min-height:130px;margin-top:24px;padding:14px;background:var(--chalk);color:var(--ink);border:0;font:inherit;display:block}
+dialog{width:92vw;height:80vh;margin:auto;border:0;background:var(--ink);color:var(--chalk);padding:16px}dialog .ph{height:calc(100% - 40px)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(max-width:800px){nav a{display:none}#hero,#about,.row{grid-template-columns:1fr}#hero .ph{height:62vh;order:-1}#hero{display:flex;flex-direction:column}#hero>div:first-child{padding:36px 5vw 56px}#hero h1{width:auto}.g1{grid-column:1/13;height:460px}.g2{grid-column:1/13;height:240px}.g3{grid-column:1/6}.g4{grid-column:6/13}.strip .ph{height:340px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><b>Michele Tempesta</b>
+<a href="#work" data-it="Lavori">Work</a><a href="#education" data-it="Formazione">Education</a><a href="#shows" data-it="Eventi">Shows</a><a href="#contact" data-it="Contatti">Contact</a>
+<button id="lang" aria-label="Cambia lingua in italiano">IT</button></nav>
+
+<section id="hero"><div>
+<h1 data-it="Formare la prossima generazione di barbieri.">Educating the next generation of barbering.</h1>
+<p data-it="Condividere conoscenze, sviluppare competenze e dare forma alla cultura barber moderna attraverso la formazione internazionale.">Sharing knowledge, developing skills and shaping modern barber culture through international education.</p>
+<a class="btn solid" href="#work" data-it="Scopri i miei lavori">Explore my work</a><a class="btn" href="#education" data-it="Formazione e seminari">Education &amp; seminars</a></div>
+<div class="ph" data-it="Foto: ritratto di Michele, verticale">Photo: portrait of Michele, vertical</div></section>
+
+<section id="work" class="dark"><h2 data-it="Precisione. Tecnica. Carattere.">Precision. Technique. Character.</h2>
+<div class="gal">
+<button class="ph g1" data-it="Foto: taglio riccio">Photo: curly cut</button><button class="ph g2" data-it="Foto: stile testurizzato">Photo: textured style</button><button class="ph g3" data-it="Foto: dettaglio di precisione">Photo: precision detail</button><button class="ph g4" data-it="Foto: finitura, profilo">Photo: finish, side angle</button></div></section>
+
+<section id="about"><div class="ph" data-it="Foto: Michele al lavoro">Photo: Michele at work</div>
+<div><h2 data-it="La persona dietro la formazione.">The person behind the education.</h2>
+<blockquote data-it="Barbiere, formatore, relatore ai seminari e fondatore di Stormen Barber.">Barber, educator, seminar presenter and founder of Stormen Barber.</blockquote>
+<p data-it="Il suo lavoro unisce la tecnica alla poltrona e la condivisione con altri professionisti.">His work joins technique at the chair with sharing it among fellow professionals.</p></div></section>
+
+<section id="education" class="graph"><h2 data-it="La conoscenza che fa crescere il settore.">Knowledge that moves the industry forward.</h2>
+<div class="rows">
+<div class="row"><h3 data-it="Seminari professionali">Professional seminars</h3><p data-it="Incontri dedicati alla tecnica e alla cultura barber per professionisti.">Sessions on technique and barber culture for professionals.</p></div>
+<div class="row"><h3 data-it="Workshop">Workshops</h3><p data-it="Apprendimento tecnico pratico, per sviluppare le competenze.">Hands-on technical learning to develop skills.</p></div>
+<div class="row"><h3 data-it="Dimostrazioni dal vivo">Live demonstrations</h3><p data-it="La tecnica mostrata passo dopo passo davanti al pubblico.">Technique shown step by step in front of an audience.</p></div>
+<div class="row"><h3 data-it="Collaborazioni formative">Educational collaborations</h3><p data-it="Progetti con accademie, eventi e aziende del settore.">Projects with academies, events and industry companies.</p></div></div>
+<a class="btn solid" href="#contact" data-path="0" data-it="Richiedi un seminario">Enquire about a seminar</a></section>
+
+<section id="shows" class="dark"><div class="t"><h2 data-it="Oltre i confini. Attraverso il barbering.">Beyond borders. Through barbering.</h2></div>
+<div class="strip" tabindex="0"><div class="ph" data-it="Foto: sul palco">Photo: on stage</div><div class="ph" data-it="Foto: presentazione">Photo: presenting</div><div class="ph" data-it="Foto: dimostrazione a un evento">Photo: event demonstration</div></div></section>
+
+<section id="stormen"><h2>Stormen Barber</h2><p data-it="Fondata da Michele. Costruita sulla cultura barber.">Founded by Michele. Built on barber culture.</p><div class="ph" data-it="Foto: Stormen Barber">Photo: Stormen Barber</div></section>
+
+<section id="partners"><h2 data-it="Strumenti professionali. Una visione condivisa.">Professional tools. Shared vision.</h2>
+<div class="marks"><span>Gamma Più</span><span>Mezzalama Pro</span></div><div class="ph" data-it="Foto: collaborazione con i brand">Photo: brand collaboration</div></section>
+
+<section id="contact" class="dark"><h2 data-it="Creiamo qualcosa insieme.">Let’s create something together.</h2>
+<div class="paths">
+<button aria-pressed="false" data-it="Formazione e seminari">Education and seminar bookings</button><button aria-pressed="false" data-it="Inviti a eventi e show">Event and show invitations</button><button aria-pressed="false" data-it="Collaborazioni professionali">Professional collaborations</button><button aria-pressed="false" data-it="Richieste generali">General enquiries</button></div>
+<textarea id="msg" aria-label="Message / Messaggio"></textarea>
+<button class="btn solid" id="copy" data-it="Copia il messaggio">Copy message</button><a class="btn" href="https://www.instagram.com/mitebarber/" target="_blank" rel="noopener" data-it="Apri Instagram">Open Instagram</a>
+<p id="status" role="status"></p></section>
+
+<dialog><form method="dialog"><button data-it="Chiudi">Close</button></form><div class="ph" id="big"></div></dialog>
+<script>
+const $=s=>[...document.querySelectorAll(s)],msg=document.getElementById('msg'),status=document.getElementById('status'),L=document.getElementById('lang'),els=$('[data-it]');
+els.forEach(e=>e.dataset.en=e.textContent);
+let lang='en',path=0;
+const paths=$('.paths button');
+function pick(i){path=i;paths.forEach((b,n)=>b.setAttribute('aria-pressed',n==i));msg.value=(lang=='it'?'Ciao Michele, ti scrivo per: ':'Hello Michele, I’m writing about: ')+paths[i].textContent+'.\n';status.textContent=''}
+function set(l){lang=l;document.documentElement.lang=l;els.forEach(e=>e.textContent=e.dataset[l]);L.textContent=l=='en'?'IT':'EN';L.setAttribute('aria-label',l=='en'?'Cambia lingua in italiano':'Switch to English');document.title='Michele Tempesta | '+(l=='en'?'International Barber Educator':'Formatore barber internazionale');document.querySelector('meta[name=description]').content=l=='en'?'Barber education, seminars and live demonstrations by Michele Tempesta.':'Formazione barber, seminari e dimostrazioni dal vivo di Michele Tempesta.';pick(path)}
+L.onclick=()=>{const n=lang=='en'?'it':'en';set(n);history.replaceState(null,'',n=='it'?'#it':location.pathname)};
+paths.forEach((b,i)=>b.onclick=()=>pick(i));
+$('[data-path]').forEach(a=>a.addEventListener('click',()=>pick(+a.dataset.path)));
+document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.writeText(msg.value);status.textContent=lang=='it'?'Copiato. Incollalo in un messaggio su Instagram.':'Copied. Paste it into an Instagram message.'}catch(e){msg.select();status.textContent=lang=='it'?'Seleziona e copia il testo qui sopra.':'Select and copy the text above.'}};
+$('.gal button').forEach(b=>b.onclick=()=>{document.getElementById('big').textContent=b.textContent;document.querySelector('dialog').showModal()});
+set(location.hash=='#it'?'it':'en');
+</script>
+</body>
+</html>

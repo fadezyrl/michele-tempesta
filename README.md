@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Michele Tempesta
 
-## Getting Started
+Personal brand website for Michele Tempesta, international barber educator. English and Italian single page with work gallery, education, shows, partnerships and enquiry paths.
 
-First, run the development server:
+The original HTML reference lives at `Michele Tempesta _ International Barber Educator.html`. Real photos live in `public/assets/images/` and the course clip in `public/assets/videos/`. Partner logos are currently 150×150 files.
+
+## Stack
+
+- Next.js 16 (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS 4
+
+## Setup
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Production build |
+| `npm run start` | Serve the production build |
+| `npm run lint` | Run ESLint |
 
-## Learn More
+## Environment
 
-To learn more about Next.js, take a look at the following resources:
+No environment variables are required for the current frontend scaffold.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `app/` — layout, page, global styles and design tokens
+- `components/sections/` — page sections matching the HTML reference
+- `components/site/` — nav, footer, homepage shell, photo placeholders
+- `components/providers/` — client language state (EN / IT)
+- `lib/copy.ts` — bilingual copy
+- `lib/media.ts` — image and video paths used on the page
+- `public/assets/images/` — renamed site photos
+- `public/assets/videos/` — education course clip
 
-## Deploy on Vercel
+## Language
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The site defaults to English. Switch with the **IT** control, or open `/#it`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Enquiry flow
+
+Contact paths fill a message that can be copied and pasted into Instagram (`@mitebarber`). There is no backend form yet.

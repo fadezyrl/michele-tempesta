@@ -5,9 +5,9 @@ import { SitePhoto } from "@/components/site/SitePhoto";
 import { media } from "@/lib/media";
 
 const showSizes = [
-  "(max-width: 800px) 78vw, 760px",
-  "(max-width: 800px) 60vw, 380px",
-  "(max-width: 800px) 78vw, 760px",
+  "(max-width: 800px) 78vw, 420px",
+  "(max-width: 800px) 78vw, 420px",
+  "(max-width: 800px) 78vw, 420px",
 ] as const;
 const showPositions = ["low", "mid", "upper"] as const;
 

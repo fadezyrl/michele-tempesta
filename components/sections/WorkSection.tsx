@@ -7,10 +7,10 @@ import { media } from "@/lib/media";
 
 const galleryClasses = ["g1", "g2", "g3", "g4"] as const;
 const gallerySizes = [
-  "(max-width: 800px) 100vw, 42vw",
-  "(max-width: 800px) 100vw, 58vw",
   "(max-width: 800px) 50vw, 25vw",
-  "(max-width: 800px) 50vw, 33vw",
+  "(max-width: 800px) 50vw, 25vw",
+  "(max-width: 800px) 50vw, 25vw",
+  "(max-width: 800px) 50vw, 25vw",
 ] as const;
 const galleryPositions = ["top", "upper", "upper", "top"] as const;
 
